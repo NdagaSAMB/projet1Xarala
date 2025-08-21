@@ -1,0 +1,274 @@
+*{
+    margin: 0;
+     font-family: 'Poppins', sans-serif;
+}
+/*le navbar*/
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    
+
+}
+
+.logo{
+    font-size: 20px;  /*la taille du texte*/
+    font-weight: bold; /*ma permis de mettre le texte de xarala en gras */
+
+}
+
+.Menu{
+    list-style: none;
+    display: flex;
+    gap: 20px;/*espace entre chaque element*/
+    text-decoration: none;
+    
+
+}
+
+.Menu li a{
+    text-decoration: none;
+    color: black;
+    display: flex;
+}
+
+.btn button{
+    background: linear-gradient(to right, orange, brown);
+    color: aliceblue;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer; /*permet que quand tu clique , y'a le truc la , il est cliquable , bref j'ai compris */
+
+}
+
+/* premier partie*/
+.hero{
+    background-color:  #f15a24;
+    text-align: center;
+    padding: 80px 40px;
+    border-radius: 30px;
+    margin: 60px;
+
+}
+
+.hero h1{
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    line-height: 1.9;
+
+    
+    
+}
+
+.hero .partie-foncé {
+  background: black;
+  color: white;
+  padding: 5px 12px;   /* espace interne autour du texte */
+  border-radius: 5px;
+  margin: 0 5px;       /* espace externe à gauche/droite */
+  font-family: Arial, sans-serif;
+}
+
+
+.hero p{
+    margin-top: 20px;
+    font-size: 14px;
+    color: white;
+    display: inline-block;
+    padding: 15px 20px;
+    background: rgba(248, 182, 132, 0.2);
+    border-radius: 10px;
+}
+
+/* deuxieme partie*/
+
+.marche{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+    gap: 40px;
+    
+}
+
+.marche-content{
+    flex: 1;
+}
+
+.marche h2{
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.marche-list{
+    display: flex;
+    flex-direction: column;/* nous a permis a ce que les elements s'alignent de haut en bas*/
+    gap: 15px;
+}
+
+.box{
+    border: 1px solid #f28c28;/* orange clair */
+    padding: 15px 20PX ;/* cree un espace entre le  contenu d'un element et sa bordure  */
+    border-radius: 8px;
+    font-size: 20px;
+    color: #333;
+}
+
+.partie-foncé{
+    color:#f28c28;
+    font-weight: 700;
+}
+
+.marche-image img{
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* 3eme partie*/
+
+.signifierpourvous{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+    gap: 40px;
+    
+}
+
+.signifierpourvous-content{
+    flex: 1;
+}
+
+.signifierpourvous h2{
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.signifierpourvous-list{
+    display: flex;
+    flex-direction: column;/* nous a permis a ce que les elements s'alignent de haut en bas*/
+    gap: 15px;
+}
+
+.box{
+    border: 1px solid #f28c28;/* orange clair */
+    padding: 15px 20PX ;/* cree un espace entre le  contenu d'un element et sa bordure  */
+    border-radius: 8px;
+    font-size: 20px;
+    color: #333;
+}
+
+
+.signifierpourvous-image img{
+    max-width: 100%;
+    height: auto;
+}
+
+/*4eme partie*/
+
+
+.lasolution360 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  
+}
+
+.lasolution360-content {
+  background: linear-gradient(135deg, #ff4800, #ff6a00);
+  border-radius: 20px;
+  color: white;
+  width: 100%;
+  padding: 50px;
+  text-align: left;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.lasolution360-content h2 {
+  background: #1c1c1c;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 20px;
+  margin-bottom: 20px;
+  
+}
+
+.lasolution360-content ul {
+  list-style: none;
+  background: rgba(248, 182, 132, 0.2);
+  border-radius: 5px;
+  padding: 10px;
+  margin: 0 5px;       /* espace externe à gauche/droite */
+    padding: 40px 20px;
+
+
+}
+
+.lasolution360-content ul li {
+  margin: 10px 0;
+  padding-left: 20px;
+  position: relative;
+}
+
+.lasolution360-content ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: yellow;
+  font-weight: bold;
+}
+
+.avantage{
+    padding: 60px 80px;
+    text-align: center;
+}
+
+.avantage h2{
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #222;
+}
+
+.avantage-container{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.carte{
+    flex:1;/* a permis a ce que les deux cartes ne soient pas coler*/
+    min-width: 100;
+    max-width: 200;
+    background: #fffefa;
+    border: 1px solid #f28c28;
+    border-radius: 12px;
+    padding: 60px;
+    text-align: left;
+}
+
+.carte h3{
+    color: #f28c28;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.carte ul{
+    list-style: disc inside;
+    color: #333;
+    line-height: 1.7;
+    
+}
