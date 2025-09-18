@@ -15,6 +15,7 @@
 .logo{
     font-size: 20px;  /*la taille du texte*/
     font-weight: bold; /*ma permis de mettre le texte de xarala en gras */
+    color: #ff4800;
 
 }
 
@@ -58,9 +59,6 @@
     color: white;
     font-weight: bold;
     line-height: 1.9;
-
-    
-    
 }
 
 .hero .partie-foncé {
@@ -272,3 +270,479 @@
     line-height: 1.7;
     
 }
+
+
+
+
+/* cinquiéme partie*/
+/* === Section chiffres clés === */
+*{
+  --brand: #ff6a00;
+  --brand-deep: #ff4800;
+  --text: #131316;
+  --muted: #5b5b63;
+  --card-bg: #ffffff;
+  --radius: 14px;
+  --shadow: 0 6px 20px rgba(0,0,0,.08); 
+}
+
+.metrics{
+  background: var(--brand);
+  padding: clamp(32px, 6vw, 72px) 16px;
+  color: #fff;
+}
+
+.metrics__container{
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.metrics__grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(14px, 3vw, 28px);
+}
+
+.metric-card{
+  background: var(--card-bg);
+  color: var(--text);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 22px;
+  display: grid;
+  justify-items: start;
+  row-gap: 6px;
+}
+
+.metric-badge{
+  display: inline-block;
+  background: var(--brand-deep);
+  color: #fff;
+  font-weight: 800;
+  font-size: 18px;
+  padding: 10px 14px;
+  border-radius: 10px;
+}
+
+.metric-title{
+  margin: 10px 0 0;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.metric-desc{
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.accent{
+  color: var(--brand-deep);
+  font-weight: 700;
+}
+
+
+
+
+/*sixieme partie*/
+
+/* === Section Diagnostic gratuit === */
+.diagnostic{
+  padding: 60px 80px;
+}
+
+.diagnostic h2{
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.diagnostic-container{
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  background: #fff8f5;
+  border-radius: 12px;
+  padding: 30px;
+  align-items: flex-start;
+}
+
+.diagnostic-left h3{
+  color: #ff4800;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.steps{
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 0;
+}
+
+.steps li{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+.step-number{
+  background: #ff4800;
+  color: white;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.diagnostic-right{
+  border-left: 1px solid #ddd;
+  padding-left: 30px;
+  flex: 1;
+}
+
+.diagnostic-right h4{
+  color: #ff4800;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.diagnostic-right p{
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.highlight{
+  color: #ff4800;
+  font-weight: 700;
+}
+
+.cta-btn{
+  background: linear-gradient(to right, #ff6a00, #803300);
+  color: #fff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* === Section Performance === */
+.performance{
+  padding: 60px 80px;
+}
+
+.performance-container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.performance-text h2{
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.performance-text ul{
+  list-style: disc;
+  padding-left: 18px;
+  line-height: 1.8;
+  color: #333;
+}
+
+.performance-icon{
+  flex: 0 0 auto;
+}
+
+.circle{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 6px solid #ff6a00;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fffefa;
+}
+
+.check{
+  font-size: 32px;
+  color: #ff6a00;
+  font-weight: bold;
+}
+
+
+
+/* ---- Témoignages ---- */
+.testimonials {
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.testimonial-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.testimonial-card {
+  background: #fff;
+  padding: 20px;
+  width: 280px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  text-align: left;
+  transition: 0.3s;
+}
+
+.testimonial-card.active {
+  background: #ff6600;
+  color: white;
+}
+
+.testimonial-card .author {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.testimonial-card .author img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.arrow {
+  background: #ff6600;
+  border: none;
+  color: white;
+  font-size: 24px;
+  border-radius: 50%;
+  padding: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.arrow:hover {
+  background: #cc5200;
+}
+
+/* ---- Section Contact ---- */
+.contact-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  background: #ff6600;
+  color: white;
+  padding: 20px 40px;
+  flex-wrap: wrap;
+
+}
+
+.contact-left {
+  flex: 1;
+}
+
+.contact-left .logo {
+  font-size: 2em;
+  font-weight: bold;
+  color: white;
+}
+
+.contact-left .slogan {
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.contact-right {
+  flex: 1;
+}
+
+.contact-right h2 {
+  margin-bottom: 20px;
+}
+
+form .form-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+form input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+}
+
+.btn-submit {
+  background: #222;
+  color: white;
+  border: none;
+  padding: 11px 20px;
+  display: flex;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  justify-content: space-between;
+  margin-left: 310px;
+  width: 297px; 
+
+}
+
+.btn-submit:hover {
+  background: #000;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #ff6600;
+  color: white;
+  font-size: 0.9em;
+}
+
+
+/*PARTIE RESPONSIVE*/
+
+/* --- Responsive Global --- */
+
+/* Pour les écrans jusqu'à 1200px (grands écrans, petits laptops) */
+@media (max-width: 1200px) {
+    .navbar {
+        padding: 15px 30px; /* réduit l'espacement autour de la navbar */
+    }
+    .hero {
+        padding: 60px 20px; /* réduit le padding de la section hero */
+        margin: 40px 20px;  /* réduit les marges extérieures */
+    }
+    .marche, .signifierpourvous, .lasolution360, .avantage, .diagnostic, .performance {
+        padding: 40px 20px; /* réduit le padding de toutes ces sections */
+    }
+}
+
+/* Pour les écrans jusqu'à 992px (tablettes classiques) */
+@media (max-width: 992px) {
+    .navbar {
+        flex-direction: column; /* empile les éléments de la navbar verticalement */
+        gap: 15px; /* ajoute un espace entre les éléments de la navbar */
+    }
+    .Menu {
+        flex-direction: column; /* transforme le menu horizontal en vertical */
+        gap: 10px; /* espace entre chaque lien du menu */
+    }
+    .hero h1 {
+        font-size: 18px; /* réduit la taille du titre */
+        line-height: 1.6; /* réduit l'interligne pour que le texte tienne mieux */
+    }
+    .marche, .signifierpourvous {
+        flex-direction: column; /* empile les colonnes verticalement */
+        gap: 20px; /* ajoute un petit espace entre les éléments empilés */
+    }
+    .lasolution360-content {
+        padding: 30px; /* réduit le padding interne */
+        text-align: center; /* centre le texte pour mieux s'adapter aux petits écrans */
+    }
+    .avantage-container {
+        flex-direction: column; /* empile les cartes verticalement */
+        gap: 20px; /* espace entre chaque carte */
+    }
+    .carte {
+        padding: 40px 20px; /* réduit le padding à l'intérieur de chaque carte */
+    }
+}
+
+/* Pour les écrans jusqu'à 768px (tablettes et grands mobiles) */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 16px; /* réduit encore la taille du titre */
+    }
+    .marche-image img, .signifierpourvous-image img {
+        max-width: 100%; /* l'image ne dépasse jamais la largeur de son conteneur */
+        height: auto;    /* hauteur proportionnelle */
+    }
+    .lasolution360-content h2 {
+        font-size: 18px; /* titre un peu plus petit */
+        padding: 8px 12px; /* padding réduit */
+    }
+    .lasolution360-content ul {
+        padding: 20px 10px; /* padding réduit pour la liste */
+    }
+    .diagnostic-container, .performance-container {
+        flex-direction: column; /* empile les colonnes verticalement */
+        text-align: center; /* centre le contenu */
+    }
+    .diagnostic-right {
+        border-left: none; /* supprime la bordure qui sépare les colonnes */
+        padding-left: 0; /* supprime le padding gauche */
+        margin-top: 20px; /* espace au-dessus pour séparer les sections */
+    }
+    .performance-icon {
+        margin-top: 20px; /* espace au-dessus de l'icône performance */
+    }
+    .testimonial-container {
+        flex-direction: column; /* empile les témoignages verticalement */
+    }
+    .testimonial-card {
+        width: 100%; /* chaque carte prend toute la largeur disponible */
+    }
+    .contact-section {
+        flex-direction: column; /* empile les colonnes de contact verticalement */
+        gap: 20px; /* espace entre les colonnes */
+    }
+    .btn-submit {
+        margin-left: 0; /* supprime le décalage gauche */
+        width: 100%; /* le bouton prend toute la largeur */
+        justify-content: center; /* centre le texte à l'intérieur du bouton */
+    }
+}
+
+/* Pour les écrans jusqu'à 576px (mobiles) */
+@media (max-width: 576px) {
+    .hero {
+        padding: 40px 15px; /* réduit padding pour mobiles */
+        margin: 20px 10px;  /* réduit marges extérieures */
+    }
+    .hero h1 {
+        font-size: 14px; /* titre plus petit pour les petits écrans */
+    }
+    .marche, .signifierpourvous {
+        padding: 20px 10px; /* réduit padding pour ces sections */
+    }
+    .avantage h2, .diagnostic h2, .performance-text h2 {
+        font-size: 18px; /* titres légèrement plus petits */
+    }
+    .carte {
+        padding: 30px 15px; /* padding réduit pour les cartes */
+    }
+    .lasolution360-content {
+        padding: 20px; /* réduit padding */
+    }
+    .lasolution360-content h2 {
+        font-size: 16px; /* titre plus petit */
+        padding: 6px 10px; /* padding réduit */
+    }
+    .lasolution360-content ul {
+        padding: 15px 10px; /* padding réduit pour la liste */
+    }
+    .metrics__grid {
+        grid-template-columns: 1fr; /* la grille devient 1 seule colonne */
+    }
+    .form-row {
+        flex-direction: column; /* empile les champs du formulaire verticalement */
+    }
+}
+
+

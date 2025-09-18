@@ -1,0 +1,24 @@
+{
+  // Active les suggestions rapides (autocomplétion)
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": true,
+    "strings": true
+  },
+
+  // Active les suggestions quand tu tapes un caractère déclencheur (ex: ".")
+  "editor.suggestOnTriggerCharacters": true,
+
+  // Active la complétion avec la touche Tab
+  "editor.tabCompletion": "on",
+
+  // Montre les paramètres de suggestion même sans taper
+  "editor.suggest.showWords": true,
+
+  // Active l'intellisense pour HTML/CSS/JS/PHP
+  "emmet .includeLanguages": {
+    "javascript": "javascriptreact",
+    "vue-html": "html",
+    "plaintext": "html"
+  }
+}
